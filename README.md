@@ -12,7 +12,7 @@ It runs a lightweight built-in HTTP server connected to a clean, minimal web int
 
 ## Features
 
-* **Fast Search:** Tokenizes text, removes stop words, and returns the Top-5 most relevant documents.
+**Fast Search:** Tokenizes text, removes stop words, and returns the Top-5 most relevant documents.
 
 * **Autocomplete:** Suggests words as you type using a Trie.
 
