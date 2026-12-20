@@ -34,7 +34,7 @@ It runs a lightweight built-in HTTP server connected to a clean, minimal web int
 
 * **Queue & Stacks:** Handles query queuing, Back/Forward history, and Undo actions.
 
-## How to Run
+## How to Run :
 
 Make sure you have **JDK 11 or later** installed, then open a terminal inside the project folder (where `Main.java` is located):
 
